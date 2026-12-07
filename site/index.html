@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Quotes Generator – a fresh quote, one tap away</title>
+<meta name="description" content="Tap once for a fresh, well-sourced quote. Fast, offline-ready and installable on your phone.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#fafaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e0e12" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Quotes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to quote</a>
+<header class="bar">
+  <span class="brand"><svg width="22" height="22" viewBox="0 0 512 512" aria-hidden="true"><use href="icon.svg#m"/></svg> Quotes</span>
+  <button id="theme" class="ico" type="button" aria-label="Switch colour theme">◐</button>
+</header>
+<main id="main">
+  <p class="eyebrow">Quote of the moment</p>
+  <figure class="card" id="card">
+    <blockquote><p id="text">The journey of a thousand miles begins with a single step.</p></blockquote>
+    <figcaption id="by">Laozi, Tao Te Ching</figcaption>
+  </figure>
+  <div class="actions">
+    <button id="new" class="btn primary" type="button">New quote <kbd>N</kbd></button>
+    <button id="copy" class="btn" type="button">Copy</button>
+    <button id="share" class="btn" type="button" hidden>Share</button>
+    <button id="install" class="btn" type="button" hidden>Install app</button>
+  </div>
+  <p id="ios" class="hint" hidden>On iPhone: tap Share, then “Add to Home Screen”.</p>
+</main>
+<footer class="foot">Works offline once opened. Press N or Space for a new quote.</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="hint">Turn on JavaScript to get new quotes.</p></noscript>
+<script src="quotes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
